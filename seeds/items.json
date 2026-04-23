@@ -1,0 +1,12 @@
+[
+  {"name": "Rusty Dagger", "type": "weapon", "category": "weapon", "equippable": true, "slot": "main_hand", "description": "A short blade with a chipped edge. Better than nothing.", "sell_value": 2},
+  {"name": "Wooden Shield", "type": "armor", "category": "armor", "equippable": true, "slot": "off_hand", "description": "A round shield of oak planks. Dented but serviceable.", "sell_value": 3},
+  {"name": "Leather Vest", "type": "armor", "category": "armor", "equippable": true, "slot": "armor", "description": "Hardened leather chest piece. Smells like old horse.", "sell_value": 5},
+  {"name": "Traveler's Cloak", "type": "armor", "category": "accessory", "equippable": true, "slot": "accessory", "description": "A warm wool cloak. Keeps the rain off.", "sell_value": 3},
+  {"name": "Healing Potion", "type": "consumable", "category": "consumable", "equippable": false, "consumable": true, "description": "A small vial of red liquid. Restores 8 HP.", "sell_value": 5},
+  {"name": "Mana Draught", "type": "consumable", "category": "consumable", "equippable": false, "consumable": true, "description": "A shimmering blue potion. Restores 5 mana.", "sell_value": 5},
+  {"name": "Torch", "type": "tool", "category": "tool", "equippable": false, "consumable": true, "description": "A tarred stick. Provides light for about an hour.", "sell_value": 1},
+  {"name": "Lockpick", "type": "tool", "category": "tool", "equippable": false, "consumable": true, "description": "Thin metal pick. Fragile. One use.", "sell_value": 3},
+  {"name": "Lucky Coin", "type": "trinket", "category": "trinket", "equippable": true, "slot": "accessory", "description": "A bent copper coin with a hole through it. Feels warm to the touch.", "sell_value": 1},
+  {"name": "Iron Shortsword", "type": "weapon", "category": "weapon", "equippable": true, "slot": "main_hand", "description": "A proper blade, well-balanced and sharp.", "sell_value": 12}
+]

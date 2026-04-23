@@ -1,0 +1,14 @@
+[
+  {"text": "They say the cellar beneath the inn connects to old smuggler tunnels.", "type": "public", "requires_persuasion": false, "gold_cost": 0},
+  {"text": "A merchant from the east was asking about a stolen shipment. Seemed desperate.", "type": "public", "requires_persuasion": false, "gold_cost": 0},
+  {"text": "Bran Ironkettle used to be a soldier before he bought this place. Don't ask him about it.", "type": "public", "requires_persuasion": false, "gold_cost": 0},
+  {"text": "Room three upstairs? Nobody stays there twice. They hear things at night.", "type": "public", "requires_persuasion": false, "gold_cost": 0},
+  {"text": "The bard — Sera — she's not just a musician. I've seen her pass notes to strangers.", "type": "private", "requires_persuasion": true, "gold_cost": 0},
+  {"text": "Old Margit claims she saw lights in the forest last moon. Not campfires. Something else.", "type": "public", "requires_persuasion": false, "gold_cost": 0},
+  {"text": "There's a bounty on a deserter from the king's guard. Thirty gold pieces, dead or alive.", "type": "private", "requires_persuasion": false, "gold_cost": 5},
+  {"text": "Pip found something in the walls. A ring, I think. Noble-looking. That kid's going to get in trouble.", "type": "private", "requires_persuasion": true, "gold_cost": 0},
+  {"text": "The crossroads shrine was vandalized last week. Someone carved strange symbols into the stone.", "type": "public", "requires_persuasion": false, "gold_cost": 0},
+  {"text": "I heard the wine cellar has a false wall. Bran keeps something behind it — not just wine.", "type": "private", "requires_persuasion": true, "gold_cost": 3},
+  {"text": "There's talk of wolf attacks on the north road. Bigger wolves than normal, they say.", "type": "public", "requires_persuasion": false, "gold_cost": 0},
+  {"text": "The fortune teller carries a cursed amulet. She can't take it off. It whispers to her.", "type": "private", "requires_persuasion": true, "gold_cost": 5}
+]

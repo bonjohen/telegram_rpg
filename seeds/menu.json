@@ -1,0 +1,10 @@
+[
+  {"name": "Hearth Stew", "type": "food", "category": "food", "price": 3, "description": "A thick bowl of root vegetables and mystery meat. Filling and warm.", "effect": "Restores 2 HP"},
+  {"name": "Roast Pheasant", "type": "food", "category": "food", "price": 8, "description": "A whole roasted bird with herbs. A proper meal.", "effect": "Restores 5 HP"},
+  {"name": "Bread and Cheese", "type": "food", "category": "food", "price": 1, "description": "Simple but honest. Comes with a pat of butter.", "effect": "Restores 1 HP"},
+  {"name": "Ale", "type": "drink", "category": "drink", "price": 2, "description": "Bran's house ale. Dark and malty.", "effect": "None"},
+  {"name": "Spiced Wine", "type": "drink", "category": "drink", "price": 5, "description": "Warm mulled wine with cinnamon and clove. Takes the chill off.", "effect": "Restores 1 mana"},
+  {"name": "Dwarven Firewater", "type": "drink", "category": "drink", "price": 10, "description": "Imported. Burns going down and burns coming back up. Not for the faint-hearted.", "effect": "+1 Courage condition, -1 Perception for 3 turns"},
+  {"name": "Herbal Tea", "type": "drink", "category": "drink", "price": 3, "description": "Old Margit's blend. Tastes like dirt and moonlight.", "effect": "Restores 2 mana"},
+  {"name": "Room (one night)", "type": "service", "category": "service", "price": 15, "description": "A small but clean room upstairs. Comes with a lock and a candle.", "effect": "Full rest: restores all HP and mana"}
+]

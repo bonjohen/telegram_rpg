@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Traveling Merchant",
+    "description": "A merchant caravan has stopped at the inn. A weathered trader spreads exotic wares across a table — odd trinkets, foreign spices, and a suspiciously cheap sword.",
+    "type": "merchant",
+    "effects": ["New items available for purchase", "Crowd level increases"]
+  },
+  {
+    "name": "Bardic Performance",
+    "description": "Sera Nightwhisper takes the stage and begins an old ballad about a dragonslayer and a cursed crown. The crowd goes quiet, drawn in by her voice.",
+    "type": "performance",
+    "effects": ["Noise level drops to 'hushed'", "Sera's disposition +5 to all"]
+  },
+  {
+    "name": "Bar Argument",
+    "description": "Two locals get into a heated argument over a dice game. Accusations of cheating fly, and a mug shatters on the floor. Bran looks irritated.",
+    "type": "argument",
+    "effects": ["Noise level increases to 'rowdy'", "Possible fight if not de-escalated"]
+  },
+  {
+    "name": "Suspicious Traveler",
+    "description": "A cloaked figure enters the inn, orders nothing, and sits in the corner watching everyone. They clutch a sealed scroll case.",
+    "type": "suspicious",
+    "effects": ["Perception check opportunity", "May offer a secret quest hook"]
+  },
+  {
+    "name": "Kitchen Fire",
+    "description": "A crash from the kitchen followed by a plume of smoke. Bran rushes to put out a grease fire. The food service is interrupted.",
+    "type": "incident",
+    "effects": ["No food purchases for a short time", "Athletics check to help extinguish"]
+  },
+  {
+    "name": "Arm-Wrestling Tournament",
+    "description": "Durgan slams his elbow on the table and challenges anyone brave enough to face him. A small crowd gathers, coins changing hands on bets.",
+    "type": "contest",
+    "effects": ["Athletics check to compete", "Gold prize for winner"]
+  }
+]

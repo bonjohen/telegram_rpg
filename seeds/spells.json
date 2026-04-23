@@ -1,0 +1,8 @@
+[
+  {"name": "Minor Heal", "description": "A warm glow mends small wounds.", "mana_cost": 3, "target_type": "self_or_ally", "effect": "Restores 5 HP to target", "cooldown_turns": 0, "max_charges": 0},
+  {"name": "Spark", "description": "A small bolt of lightning arcs from your fingertips.", "mana_cost": 2, "target_type": "enemy", "effect": "Deals 4 damage to target", "cooldown_turns": 0, "max_charges": 0},
+  {"name": "Shield of Light", "description": "A translucent barrier of golden light surrounds you.", "mana_cost": 4, "target_type": "self", "effect": "Reduces next incoming damage by 5", "cooldown_turns": 3, "max_charges": 0},
+  {"name": "Detect Magic", "description": "Your eyes glow faintly as you sense nearby enchantments.", "mana_cost": 2, "target_type": "area", "effect": "Reveals magical items and auras in the inn", "cooldown_turns": 0, "max_charges": 0},
+  {"name": "Charm", "description": "Your words carry an unnatural persuasiveness.", "mana_cost": 3, "target_type": "npc", "effect": "+10 disposition with target NPC for current interaction", "cooldown_turns": 5, "max_charges": 0},
+  {"name": "Mend", "description": "You repair a small object with a touch.", "mana_cost": 1, "target_type": "item", "effect": "Repairs one damaged item", "cooldown_turns": 0, "max_charges": 0}
+]

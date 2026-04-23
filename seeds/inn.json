@@ -1,0 +1,8 @@
+{
+  "name": "The Hearthstone Inn",
+  "description": "A sturdy stone-and-timber inn at the crossroads of three trade routes. The common room is warm and dimly lit, with a massive fireplace dominating the north wall. Rough-hewn tables and benches fill the space, and the smell of roasting meat and spiced ale hangs in the air. A stairway leads up to the guest rooms.",
+  "time_of_day": "evening",
+  "crowd_level": "moderate",
+  "noise_level": "lively",
+  "rooms_available": 5
+}

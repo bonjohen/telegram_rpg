@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Bran Ironkettle",
+    "role": "innkeeper",
+    "description": "A broad-shouldered dwarf with a braided copper beard and a perpetual squint. He runs the Hearthstone with brisk efficiency and a surprisingly gentle hand for drunks.",
+    "disposition": 60,
+    "conversation_hooks": ["Ask about the menu", "Ask about rooms", "Ask about recent travelers", "Complain about the noise"],
+    "secrets": ["Knows about a hidden cellar passage", "Owes a debt to the merchant guild"]
+  },
+  {
+    "name": "Sera Nightwhisper",
+    "role": "bard",
+    "description": "A half-elf woman in a patchwork cloak, idly tuning a lute near the hearth. She trades songs for stories and knows more than she lets on.",
+    "disposition": 55,
+    "conversation_hooks": ["Request a song", "Trade a story", "Ask about the road north", "Buy her a drink"],
+    "secrets": ["She is a spy for a distant court", "Knows the true name of the ghost in room 3"]
+  },
+  {
+    "name": "Old Margit",
+    "role": "fortune teller",
+    "description": "A hunched human woman wrapped in shawls, nursing an herbal brew in the darkest corner. Her milky left eye seems to track things no one else can see.",
+    "disposition": 40,
+    "conversation_hooks": ["Ask for a reading", "Ask about the old days", "Offer a coin", "Ask about the strange sounds at night"],
+    "secrets": ["Can actually sense magical auras", "Hides a cursed amulet under her shawls"]
+  },
+  {
+    "name": "Durgan the Scarred",
+    "role": "mercenary",
+    "description": "A tall, grim human man in battered chainmail, drinking alone at a table near the door. A long scar runs from his left temple to his jaw. He watches everyone who enters.",
+    "disposition": 35,
+    "conversation_hooks": ["Ask about his scar", "Offer to buy a round", "Ask about work", "Challenge him to arm-wrestling"],
+    "secrets": ["He is a deserter from the king's guard", "Carries a sealed letter he cannot read"]
+  },
+  {
+    "name": "Pip",
+    "role": "urchin",
+    "description": "A scrawny halfling child who darts between tables collecting mugs and scraps. Quick-fingered and sharp-eared, Pip seems to be everywhere at once.",
+    "disposition": 50,
+    "conversation_hooks": ["Offer food", "Ask what Pip has overheard", "Ask about the back alley", "Give a coin"],
+    "secrets": ["Knows every secret passage in the inn", "Pickpocketed a noble's signet ring last week"]
+  }
+]

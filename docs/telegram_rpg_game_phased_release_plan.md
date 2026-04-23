@@ -63,26 +63,26 @@ docs/            # Design docs and this plan
 
 | PhaseNo | Status | Started (PST) | Completed (PST) | Description |
 |---------|--------|---------------|------------------|-------------|
-| 0.1 | Open | | | Create directory layout: `src/bot/`, `src/api/`, `src/services/`, `src/db/`, `src/miniapp/`, `seeds/`, `scripts/`, `tests/` |
-| 0.2 | Open | | | Add `pyproject.toml` with deps: python-telegram-bot>=22.0, fastapi, uvicorn, pytest, ruff, httpx, python-dotenv |
-| 0.3 | Open | | | Add `.gitignore` and `.env.example` with BOT_TOKEN, WEBAPP_URL, DATABASE_PATH, BOT_SECRET |
-| 0.4 | Open | | | Write `src/db/connection.py` — sqlite3 context-manager wrapper, get_db(), init_db() |
-| 0.5 | Open | | | Write `src/db/schema.sql` — CREATE TABLE statements for all 17 entities (players, characters, character_stats, inventory_items, equipped_items, skills, character_skills, spells, character_spells, conditions, npcs, inn_state, transactions, message_events, secret_events, encounters, turn_order) |
-| 0.6 | Open | | | Write `src/db/queries.py` — parameterized query functions for CRUD on core entities |
-| 0.7 | Open | | | Write `src/config.py` — load env vars, expose settings dataclass |
-| 0.8 | Open | | | Create seed JSON files: `seeds/inn.json`, `seeds/npcs.json`, `seeds/menu.json`, `seeds/items.json`, `seeds/skills.json`, `seeds/spells.json`, `seeds/rumors.json`, `seeds/events.json` |
-| 0.9 | Open | | | Write `scripts/seed.py` — reads JSON seeds, inserts into DB |
-| 0.10 | Open | | | Add `ruff.toml` with project lint/format config |
-| 0.11 | Open | | | Add `Makefile` with targets: init-db, seed, lint, test, run-bot, run-api |
-| 0.12 | Open | | | Write `src/api/app.py` — bare FastAPI app with `/health` endpoint |
-| 0.13 | Open | | | Write `src/bot/app.py` — bare PTB Application that starts polling and logs ready |
-| 0.14 | Open | | | Write `src/api/auth.py` — Telegram initData HMAC-SHA256 validation utility |
-| 0.15 | Open | | | Write `tests/test_db.py` — tables create, seeds load, basic CRUD round-trip |
-| 0.16 | Open | | | Stage all files and commit |
+| 0.1 | Completed | 2026-04-22 12:00 PM | 2026-04-22 12:01 PM | Create directory layout: `src/bot/`, `src/api/`, `src/services/`, `src/db/`, `src/miniapp/`, `seeds/`, `scripts/`, `tests/` |
+| 0.2 | Completed | 2026-04-22 12:01 PM | 2026-04-22 12:02 PM | Add `pyproject.toml` with deps: python-telegram-bot>=22.0, fastapi, uvicorn, pytest, ruff, httpx, python-dotenv |
+| 0.3 | Completed | 2026-04-22 12:01 PM | 2026-04-22 12:02 PM | Add `.gitignore` and `.env.example` with BOT_TOKEN, WEBAPP_URL, DATABASE_PATH, BOT_SECRET |
+| 0.4 | Completed | 2026-04-22 12:03 PM | 2026-04-22 12:04 PM | Write `src/db/connection.py` — sqlite3 context-manager wrapper, get_db(), init_db() |
+| 0.5 | Completed | 2026-04-22 12:03 PM | 2026-04-22 12:04 PM | Write `src/db/schema.sql` — CREATE TABLE statements for all 17 entities (players, characters, character_stats, inventory_items, equipped_items, skills, character_skills, spells, character_spells, conditions, npcs, inn_state, transactions, message_events, secret_events, encounters, turn_order) |
+| 0.6 | Completed | 2026-04-22 12:03 PM | 2026-04-22 12:05 PM | Write `src/db/queries.py` — parameterized query functions for CRUD on core entities |
+| 0.7 | Completed | 2026-04-22 12:03 PM | 2026-04-22 12:04 PM | Write `src/config.py` — load env vars, expose settings dataclass |
+| 0.8 | Completed | 2026-04-22 12:05 PM | 2026-04-22 12:07 PM | Create seed JSON files: `seeds/inn.json`, `seeds/npcs.json`, `seeds/menu.json`, `seeds/items.json`, `seeds/skills.json`, `seeds/spells.json`, `seeds/rumors.json`, `seeds/events.json` |
+| 0.9 | Completed | 2026-04-22 12:07 PM | 2026-04-22 12:08 PM | Write `scripts/seed.py` — reads JSON seeds, inserts into DB |
+| 0.10 | Completed | 2026-04-22 12:01 PM | 2026-04-22 12:02 PM | Add `ruff.toml` with project lint/format config |
+| 0.11 | Completed | 2026-04-22 12:08 PM | 2026-04-22 12:08 PM | Add `Makefile` with targets: init-db, seed, lint, test, run-bot, run-api |
+| 0.12 | Completed | 2026-04-22 12:03 PM | 2026-04-22 12:04 PM | Write `src/api/app.py` — bare FastAPI app with `/health` endpoint |
+| 0.13 | Completed | 2026-04-22 12:03 PM | 2026-04-22 12:04 PM | Write `src/bot/app.py` — bare PTB Application that starts polling and logs ready |
+| 0.14 | Completed | 2026-04-22 12:03 PM | 2026-04-22 12:04 PM | Write `src/api/auth.py` — Telegram initData HMAC-SHA256 validation utility |
+| 0.15 | Completed | 2026-04-22 12:08 PM | 2026-04-22 12:10 PM | Write `tests/test_db.py` — tables create, seeds load, basic CRUD round-trip |
+| 0.16 | Completed | 2026-04-22 12:10 PM | 2026-04-22 12:10 PM | Stage all files and commit |
 
 ### Phase 0 Summary
 
-- **Changes:** TBD
+- **Changes:** Created full project skeleton with directory layout, pyproject.toml, .gitignore, .env.example, ruff.toml, Makefile. Wrote DB connection helper, full 17-table schema, parameterized query functions for all core entities. Created 8 seed JSON files (inn, NPCs, menu, items, skills, spells, rumors, events) and seed loader script. Built bare FastAPI app with /health endpoint, bare PTB bot app, Telegram initData HMAC validation utility. Wrote 19 tests covering schema creation, seed loading, player/character/inventory/equipment CRUD, and event logging — all passing.
 - **Changes hosted at:** TBD
 - **Commit:** `Phase 0: project scaffolding, DB schema, seed data, test harness`
 

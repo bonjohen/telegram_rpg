@@ -1,0 +1,12 @@
+[
+  {"name": "Persuasion", "description": "Convince others through charm and reasoning.", "base_modifier": 0},
+  {"name": "Intimidation", "description": "Coerce through threat and force of personality.", "base_modifier": 0},
+  {"name": "Perception", "description": "Notice hidden details and sense danger.", "base_modifier": 0},
+  {"name": "Stealth", "description": "Move unseen and act without drawing attention.", "base_modifier": 0},
+  {"name": "Athletics", "description": "Feats of strength, endurance, and physical prowess.", "base_modifier": 0},
+  {"name": "Arcana", "description": "Knowledge of magical theory and identification of enchantments.", "base_modifier": 0},
+  {"name": "Medicine", "description": "Treat wounds and identify ailments.", "base_modifier": 0},
+  {"name": "Sleight of Hand", "description": "Pick pockets, palm objects, and perform manual tricks.", "base_modifier": 0},
+  {"name": "Performance", "description": "Entertain through music, storytelling, or acrobatics.", "base_modifier": 0},
+  {"name": "Insight", "description": "Read intentions and detect deception.", "base_modifier": 0}
+]

@@ -191,24 +191,24 @@ docs/            # Design docs and this plan
 
 | PhaseNo | Status | Started (PST) | Completed (PST) | Description |
 |---------|--------|---------------|------------------|-------------|
-| 4.1 | Open | | | Add `GET /api/skills` — return character skills with modifiers (`src/api/routes/skills.py`) |
-| 4.2 | Open | | | Add `POST /api/roll` — resolve skill check (d20 + modifier vs DC), log event, return result (`src/api/routes/checks.py`) |
-| 4.3 | Open | | | Write `src/services/check_service.py` — dice roll, modifier application, public/private result routing |
-| 4.4 | Open | | | Add `GET /api/spells` — return character spells with cost, charges, cooldown, availability (`src/api/routes/spells.py`) |
-| 4.5 | Open | | | Add `POST /api/cast` — validate mana/charges/cooldown/target, apply effect, log event (`src/api/routes/spells.py`) |
-| 4.6 | Open | | | Write `src/services/spell_service.py` — cast validation, resource deduction, effect application |
-| 4.7 | Open | | | Implement `/roll` bot command — skill name + optional DC (`src/bot/handlers/roll.py`) |
-| 4.8 | Open | | | Implement `/spells` bot command — compact spell list (`src/bot/handlers/spells.py`) |
-| 4.9 | Open | | | Implement `/act` bot command — structured action picker via inline buttons (`src/bot/handlers/act.py`) |
-| 4.10 | Open | | | Implement private secret delivery — bot sends DM for hidden results (stealth, detection, private clues) (`src/services/secret_service.py`) |
-| 4.11 | Open | | | Add Skills screen to Mini App — skill list with modifiers and roll buttons (`src/miniapp/js/skills.js`) |
-| 4.12 | Open | | | Add Spells screen to Mini App — spell list with cost/charges, cast button with confirmation (`src/miniapp/js/spells.js`) |
-| 4.13 | Open | | | Write tests: skill check resolution, spell cast (success + insufficient mana + cooldown), secret delivery (`tests/test_skills.py`, `tests/test_spells.py`) |
-| 4.14 | Open | | | Stage all files and commit |
+| 4.1 | Completed | 2026-04-22 01:05 PM | 2026-04-22 01:06 PM | Add `GET /api/skills` — return character skills with modifiers (`src/api/routes/skills.py`) |
+| 4.2 | Completed | 2026-04-22 01:06 PM | 2026-04-22 01:07 PM | Add `POST /api/roll` — resolve skill check (d20 + modifier vs DC), log event, return result (`src/api/routes/checks.py`) |
+| 4.3 | Completed | 2026-04-22 01:03 PM | 2026-04-22 01:05 PM | Write `src/services/check_service.py` — dice roll, modifier application, public/private result routing |
+| 4.4 | Completed | 2026-04-22 01:07 PM | 2026-04-22 01:08 PM | Add `GET /api/spells` — return character spells with cost, charges, cooldown, availability (`src/api/routes/spells.py`) |
+| 4.5 | Completed | 2026-04-22 01:07 PM | 2026-04-22 01:08 PM | Add `POST /api/cast` — validate mana/charges/cooldown/target, apply effect, log event (`src/api/routes/spells.py`) |
+| 4.6 | Completed | 2026-04-22 01:03 PM | 2026-04-22 01:05 PM | Write `src/services/spell_service.py` — cast validation, resource deduction, effect application |
+| 4.7 | Completed | 2026-04-22 01:08 PM | 2026-04-22 01:09 PM | Implement `/roll` bot command — skill name + optional DC (`src/bot/handlers/roll.py`) |
+| 4.8 | Completed | 2026-04-22 01:09 PM | 2026-04-22 01:10 PM | Implement `/spells` bot command — compact spell list (`src/bot/handlers/spells.py`) |
+| 4.9 | Completed | 2026-04-22 01:10 PM | 2026-04-22 01:11 PM | Implement `/act` bot command — structured action picker via inline buttons (`src/bot/handlers/act.py`) |
+| 4.10 | Completed | 2026-04-22 01:03 PM | 2026-04-22 01:04 PM | Implement private secret delivery — bot sends DM for hidden results (stealth, detection, private clues) (`src/services/secret_service.py`) |
+| 4.11 | Completed | 2026-04-22 01:11 PM | 2026-04-22 01:11 PM | Add Skills screen to Mini App — skill list with modifiers and roll buttons (`src/miniapp/js/skills.js`) — already built in Phase 2, functional |
+| 4.12 | Completed | 2026-04-22 01:11 PM | 2026-04-22 01:11 PM | Add Spells screen to Mini App — spell list with cost/charges, cast button with confirmation (`src/miniapp/js/spells.js`) — already built in Phase 2, functional |
+| 4.13 | Completed | 2026-04-22 01:12 PM | 2026-04-22 01:15 PM | Write tests: skill check resolution, spell cast (success + insufficient mana + cooldown), secret delivery (`tests/test_skills.py`, `tests/test_spells.py`) |
+| 4.14 | Completed | 2026-04-22 01:15 PM | 2026-04-22 01:15 PM | Stage all files and commit |
 
 ### Phase 4 Summary
 
-- **Changes:** TBD
+- **Changes:** Built check_service (d20 + modifier vs DC, critical success/failure, event logging), spell_service (mana validation, per-spell effect application including heal, damage, shield condition, detect magic), secret_service (undelivered secret tracking and delivery). Added 3 API routes (skills, checks, spells with GET and POST). Created 3 bot handlers (/roll with args parsing, /spells compact list, /act with inline keyboard action picker). 10 new tests (70 total) covering skill checks with mocked crits, spell casting with mana validation, shield condition application.
 - **Changes hosted at:** TBD
 - **Commit:** `Phase 4: skill checks, spell casting, private secrets`
 

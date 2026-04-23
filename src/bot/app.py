@@ -21,14 +21,17 @@ def create_bot_app():
 
     # Register handlers
     from src.bot.handlers import (
+        act,
         create_character,
         help,
         inventory,
         join,
         look,
         rest,
+        roll,
         rumors,
         sheet,
+        spells,
         start,
         status,
     )
@@ -45,6 +48,10 @@ def create_bot_app():
     application.add_handler(rest.command_handler)
     application.add_handler(rest.callback_handler)
     application.add_handler(inventory.handler)
+    application.add_handler(roll.handler)
+    application.add_handler(spells.handler)
+    application.add_handler(act.command_handler)
+    application.add_handler(act.callback_handler)
 
     logger.info("Bot application created with all handlers registered")
     return application

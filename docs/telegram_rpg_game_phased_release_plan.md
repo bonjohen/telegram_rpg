@@ -159,25 +159,25 @@ docs/            # Design docs and this plan
 
 | PhaseNo | Status | Started (PST) | Completed (PST) | Description |
 |---------|--------|---------------|------------------|-------------|
-| 3.1 | Open | | | Add `GET /api/shop/menu` — return inn food/drink/room menu (`src/api/routes/shop.py`) |
-| 3.2 | Open | | | Add `POST /api/shop/buy` — validate gold, add item, deduct gold, log transaction (`src/api/routes/shop.py`) |
-| 3.3 | Open | | | Write `src/services/shop_service.py` — purchase validation, gold deduction, inventory insertion |
-| 3.4 | Open | | | Add `POST /api/rumors/listen` — pick from pool, track seen, return public/private result (`src/api/routes/rumors.py`) |
-| 3.5 | Open | | | Write `src/services/rumor_service.py` — rumor selection, dedup, optional persuasion/gold gate |
-| 3.6 | Open | | | Write `src/services/npc_service.py` — get_disposition(), modify_disposition(), conversation hooks |
-| 3.7 | Open | | | Add `POST /api/npc/talk` — NPC conversation, disposition update, may reveal rumor or secret (`src/api/routes/npc.py`) |
-| 3.8 | Open | | | Add `POST /api/rest` — validate funds/context, restore HP/mana, update conditions, log event (`src/api/routes/rest.py`) |
-| 3.9 | Open | | | Write `src/services/rest_service.py` — restoration rules, room rental flow |
-| 3.10 | Open | | | Implement `/rumors` bot command shortcut (`src/bot/handlers/rumors.py`) |
-| 3.11 | Open | | | Implement `/rest` bot command shortcut (`src/bot/handlers/rest.py`) |
-| 3.12 | Open | | | Implement `/inventory` bot command — compact text inventory list (`src/bot/handlers/inventory.py`) |
-| 3.13 | Open | | | Add Actions screen to Mini App — context-aware action list: buy food/drink, rent room, talk, rumors, rest (`src/miniapp/js/actions.js`) |
-| 3.14 | Open | | | Write tests: buy flow (success + insufficient gold), rest recovery, rumor delivery, disposition change (`tests/test_shop.py`, `tests/test_rest.py`, `tests/test_rumors.py`) |
-| 3.15 | Open | | | Stage all files and commit |
+| 3.1 | Completed | 2026-04-22 12:50 PM | 2026-04-22 12:51 PM | Add `GET /api/shop/menu` — return inn food/drink/room menu (`src/api/routes/shop.py`) |
+| 3.2 | Completed | 2026-04-22 12:50 PM | 2026-04-22 12:51 PM | Add `POST /api/shop/buy` — validate gold, add item, deduct gold, log transaction (`src/api/routes/shop.py`) |
+| 3.3 | Completed | 2026-04-22 12:48 PM | 2026-04-22 12:50 PM | Write `src/services/shop_service.py` — purchase validation, gold deduction, inventory insertion |
+| 3.4 | Completed | 2026-04-22 12:51 PM | 2026-04-22 12:52 PM | Add `POST /api/rumors/listen` — pick from pool, track seen, return public/private result (`src/api/routes/rumors.py`) |
+| 3.5 | Completed | 2026-04-22 12:48 PM | 2026-04-22 12:50 PM | Write `src/services/rumor_service.py` — rumor selection, dedup, optional persuasion/gold gate |
+| 3.6 | Completed | 2026-04-22 12:48 PM | 2026-04-22 12:50 PM | Write `src/services/npc_service.py` — get_disposition(), modify_disposition(), conversation hooks |
+| 3.7 | Completed | 2026-04-22 12:52 PM | 2026-04-22 12:53 PM | Add `POST /api/npc/talk` — NPC conversation, disposition update, may reveal rumor or secret (`src/api/routes/npc.py`) |
+| 3.8 | Completed | 2026-04-22 12:53 PM | 2026-04-22 12:54 PM | Add `POST /api/rest` — validate funds/context, restore HP/mana, update conditions, log event (`src/api/routes/rest.py`) |
+| 3.9 | Completed | 2026-04-22 12:48 PM | 2026-04-22 12:50 PM | Write `src/services/rest_service.py` — restoration rules, room rental flow |
+| 3.10 | Completed | 2026-04-22 12:54 PM | 2026-04-22 12:55 PM | Implement `/rumors` bot command shortcut (`src/bot/handlers/rumors.py`) |
+| 3.11 | Completed | 2026-04-22 12:55 PM | 2026-04-22 12:56 PM | Implement `/rest` bot command shortcut (`src/bot/handlers/rest.py`) |
+| 3.12 | Completed | 2026-04-22 12:56 PM | 2026-04-22 12:57 PM | Implement `/inventory` bot command — compact text inventory list (`src/bot/handlers/inventory.py`) |
+| 3.13 | Completed | 2026-04-22 12:57 PM | 2026-04-22 12:58 PM | Add Actions screen to Mini App — context-aware action list: buy food/drink, rent room, talk, rumors, rest (`src/miniapp/js/actions.js`) |
+| 3.14 | Completed | 2026-04-22 12:58 PM | 2026-04-22 01:02 PM | Write tests: buy flow (success + insufficient gold), rest recovery, rumor delivery, disposition change (`tests/test_shop.py`, `tests/test_rest.py`, `tests/test_rumors.py`) |
+| 3.15 | Completed | 2026-04-22 01:02 PM | 2026-04-22 01:02 PM | Stage all files and commit |
 
 ### Phase 3 Summary
 
-- **Changes:** TBD
+- **Changes:** Built shop service (menu loading, purchase with gold validation and transaction logging), rumor service (pool-based selection with dedup and gold/persuasion gates), NPC service (disposition tracking, conversation with secret reveals at high disposition), rest service (bar rest for partial recovery, room rental for full rest with condition clearing). Added 4 API routes (shop, rumors, npc, rest). Created 3 bot handlers (/rumors, /rest with callback buttons, /inventory). Updated Mini App Actions screen with food/drink/service menus and action buttons. 13 new tests (60 total).
 - **Changes hosted at:** TBD
 - **Commit:** `Phase 3: shop system, rumors, NPC disposition, rest and recovery`
 

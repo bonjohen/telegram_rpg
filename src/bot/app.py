@@ -20,7 +20,18 @@ def create_bot_app():
     application = ApplicationBuilder().token(settings.bot_token).build()
 
     # Register handlers
-    from src.bot.handlers import create_character, help, join, look, sheet, start, status
+    from src.bot.handlers import (
+        create_character,
+        help,
+        inventory,
+        join,
+        look,
+        rest,
+        rumors,
+        sheet,
+        start,
+        status,
+    )
 
     # ConversationHandler must come before simple command handlers
     application.add_handler(create_character.handler)
@@ -30,6 +41,10 @@ def create_bot_app():
     application.add_handler(status.handler)
     application.add_handler(sheet.handler)
     application.add_handler(help.handler)
+    application.add_handler(rumors.handler)
+    application.add_handler(rest.command_handler)
+    application.add_handler(rest.callback_handler)
+    application.add_handler(inventory.handler)
 
     logger.info("Bot application created with all handlers registered")
     return application

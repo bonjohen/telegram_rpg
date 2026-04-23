@@ -37,11 +37,15 @@ def health():
 
 
 # Import and include route modules
-from src.api.routes import character, equipment, inventory  # noqa: E402
+from src.api.routes import character, equipment, inventory, npc, rest, rumors, shop  # noqa: E402
 
 app.include_router(character.router, prefix="/api")
 app.include_router(inventory.router, prefix="/api")
 app.include_router(equipment.router, prefix="/api")
+app.include_router(shop.router, prefix="/api")
+app.include_router(rumors.router, prefix="/api")
+app.include_router(npc.router, prefix="/api")
+app.include_router(rest.router, prefix="/api")
 
 # Mount Mini App static files for local dev (must be last — catch-all)
 miniapp_path = Path(__file__).parent.parent / "miniapp"

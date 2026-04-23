@@ -127,25 +127,25 @@ docs/            # Design docs and this plan
 
 | PhaseNo | Status | Started (PST) | Completed (PST) | Description |
 |---------|--------|---------------|------------------|-------------|
-| 2.1 | Open | | | Add initData validation middleware to FastAPI app (`src/api/app.py`) |
-| 2.2 | Open | | | Add `GET /api/character/me` — return full character state for authenticated user (`src/api/routes/character.py`) |
-| 2.3 | Open | | | Add `GET /api/inventory` — return inventory items with category, quantity, equippable flag (`src/api/routes/inventory.py`) |
-| 2.4 | Open | | | Add `POST /api/equip` and `POST /api/unequip` — validate slot, ownership, apply change (`src/api/routes/equipment.py`) |
-| 2.5 | Open | | | Write `src/services/inventory_service.py` — equip/unequip with slot validation, ownership check |
-| 2.6 | Open | | | Create Mini App HTML shell with Telegram WebApp SDK init, theme binding, tab navigation (`src/miniapp/index.html`) |
-| 2.7 | Open | | | Write shared JS API client with initData header injection (`src/miniapp/js/api.js`) |
-| 2.8 | Open | | | Build Overview screen — name, archetype, HP, mana, gold, conditions, equipped summary, quick-nav buttons (`src/miniapp/js/overview.js`) |
-| 2.9 | Open | | | Build Inventory screen — item list with category filter, use/equip/sell action buttons (`src/miniapp/js/inventory.js`) |
-| 2.10 | Open | | | Build Equipment screen — slot display (main hand, off hand, armor, accessories), equip/unequip (`src/miniapp/js/equipment.js`) |
-| 2.11 | Open | | | Add CSS with Telegram theme variable mapping (`src/miniapp/css/style.css`) |
-| 2.12 | Open | | | Mount Mini App static files in FastAPI for local dev (`src/api/app.py`) |
-| 2.13 | Open | | | Update `/sheet` bot handler to use real Mini App URL |
-| 2.14 | Open | | | Write tests: initData validation (valid/expired/tampered), equip/unequip API, character endpoint (`tests/test_api.py`, `tests/test_inventory.py`) |
-| 2.15 | Open | | | Stage all files and commit |
+| 2.1 | Completed | 2026-04-22 12:30 PM | 2026-04-22 12:32 PM | Add initData validation middleware to FastAPI app (`src/api/app.py`) |
+| 2.2 | Completed | 2026-04-22 12:32 PM | 2026-04-22 12:33 PM | Add `GET /api/character/me` — return full character state for authenticated user (`src/api/routes/character.py`) |
+| 2.3 | Completed | 2026-04-22 12:33 PM | 2026-04-22 12:34 PM | Add `GET /api/inventory` — return inventory items with category, quantity, equippable flag (`src/api/routes/inventory.py`) |
+| 2.4 | Completed | 2026-04-22 12:34 PM | 2026-04-22 12:36 PM | Add `POST /api/equip` and `POST /api/unequip` — validate slot, ownership, apply change (`src/api/routes/equipment.py`) |
+| 2.5 | Completed | 2026-04-22 12:34 PM | 2026-04-22 12:36 PM | Write `src/services/inventory_service.py` — equip/unequip with slot validation, ownership check |
+| 2.6 | Completed | 2026-04-22 12:36 PM | 2026-04-22 12:38 PM | Create Mini App HTML shell with Telegram WebApp SDK init, theme binding, tab navigation (`src/miniapp/index.html`) |
+| 2.7 | Completed | 2026-04-22 12:36 PM | 2026-04-22 12:37 PM | Write shared JS API client with initData header injection (`src/miniapp/js/api.js`) |
+| 2.8 | Completed | 2026-04-22 12:37 PM | 2026-04-22 12:38 PM | Build Overview screen — name, archetype, HP, mana, gold, conditions, equipped summary, quick-nav buttons (`src/miniapp/js/overview.js`) |
+| 2.9 | Completed | 2026-04-22 12:38 PM | 2026-04-22 12:39 PM | Build Inventory screen — item list with category filter, use/equip/sell action buttons (`src/miniapp/js/inventory.js`) |
+| 2.10 | Completed | 2026-04-22 12:39 PM | 2026-04-22 12:40 PM | Build Equipment screen — slot display (main hand, off hand, armor, accessories), equip/unequip (`src/miniapp/js/equipment.js`) |
+| 2.11 | Completed | 2026-04-22 12:36 PM | 2026-04-22 12:37 PM | Add CSS with Telegram theme variable mapping (`src/miniapp/css/style.css`) |
+| 2.12 | Completed | 2026-04-22 12:30 PM | 2026-04-22 12:32 PM | Mount Mini App static files in FastAPI for local dev (`src/api/app.py`) |
+| 2.13 | Completed | 2026-04-22 12:40 PM | 2026-04-22 12:40 PM | Update `/sheet` bot handler to use real Mini App URL |
+| 2.14 | Completed | 2026-04-22 12:40 PM | 2026-04-22 12:45 PM | Write tests: initData validation (valid/expired/tampered), equip/unequip API, character endpoint (`tests/test_api.py`) |
+| 2.15 | Completed | 2026-04-22 12:45 PM | 2026-04-22 12:45 PM | Stage all files and commit |
 
 ### Phase 2 Summary
 
-- **Changes:** TBD
+- **Changes:** Added initData HMAC validation as FastAPI dependency. Created 3 API route modules (character, inventory, equipment) with full CRUD. Built inventory_service with ownership/slot validation. Created Mini App shell with 6 tab screens (Overview, Inventory, Equipment, Skills, Spells, Actions), shared API client with initData injection, Telegram theme CSS mapping. 9 new API tests (47 total) covering auth validation (missing/invalid/expired), character endpoint, inventory, equip/unequip flow.
 - **Changes hosted at:** TBD
 - **Commit:** `Phase 2: FastAPI backend, Mini App shell, Overview/Inventory/Equipment screens`
 

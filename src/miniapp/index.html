@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Character Sheet</title>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="app">
+        <nav id="tab-bar">
+            <button class="tab active" data-screen="overview">Overview</button>
+            <button class="tab" data-screen="inventory">Inventory</button>
+            <button class="tab" data-screen="equipment">Equipment</button>
+            <button class="tab" data-screen="skills">Skills</button>
+            <button class="tab" data-screen="spells">Spells</button>
+            <button class="tab" data-screen="actions">Actions</button>
+        </nav>
+
+        <main id="content">
+            <div id="screen-overview" class="screen active"></div>
+            <div id="screen-inventory" class="screen"></div>
+            <div id="screen-equipment" class="screen"></div>
+            <div id="screen-skills" class="screen"></div>
+            <div id="screen-spells" class="screen"></div>
+            <div id="screen-actions" class="screen"></div>
+        </main>
+
+        <div id="loading" class="loading">Loading...</div>
+        <div id="error" class="error" style="display:none;"></div>
+    </div>
+
+    <script src="js/api.js"></script>
+    <script src="js/overview.js"></script>
+    <script src="js/inventory.js"></script>
+    <script src="js/equipment.js"></script>
+    <script src="js/skills.js"></script>
+    <script src="js/spells.js"></script>
+    <script src="js/actions.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            Telegram.WebApp.ready();
+            Telegram.WebApp.expand();
+
+            // Tab navigation
+            document.querySelectorAll('.tab').forEach(tab => {
+                tab.addEventListener('click', () => {
+                    document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+                    document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
+                    tab.classList.add('active');
+                    document.getElementById('screen-' + tab.dataset.screen).classList.add('active');
+                });
+            });
+
+            // Load initial data
+            loadOverview();
+        });
+    </script>
+</body>
+</html>

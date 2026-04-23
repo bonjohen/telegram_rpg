@@ -1,5 +1,9 @@
 """Inn state and NPC presence service."""
 
+import json
+import random
+from pathlib import Path
+
 from src.db import queries
 from src.db.connection import get_db
 
@@ -37,3 +41,23 @@ def format_inn_description(inn: dict, npcs: list[dict]) -> str:
         lines.append("_The inn is strangely empty._")
 
     return "\n".join(lines)
+
+
+def trigger_random_event() -> dict | None:
+    """Trigger a random inn event. Returns event info or None if no event triggered."""
+    events_path = Path(__file__).parent.parent.parent / "seeds" / "events.json"
+    with open(events_path) as f:
+        events = json.load(f)
+
+    event = random.choice(events)
+
+    with get_db() as conn:
+        queries.update_inn_state(conn, active_event=event["name"])
+        queries.log_event(conn, "inn_event", detail=event["description"], is_public=1)
+
+    return {
+        "name": event["name"],
+        "description": event["description"],
+        "type": event["type"],
+        "effects": event.get("effects", []),
+    }

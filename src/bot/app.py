@@ -27,6 +27,7 @@ def create_bot_app():
         inventory,
         join,
         look,
+        recap,
         rest,
         roll,
         rumors,
@@ -52,6 +53,7 @@ def create_bot_app():
     application.add_handler(spells.handler)
     application.add_handler(act.command_handler)
     application.add_handler(act.callback_handler)
+    application.add_handler(recap.handler)
 
     logger.info("Bot application created with all handlers registered")
     return application

@@ -40,9 +40,11 @@ def health():
 from src.api.routes import (  # noqa: E402
     character,
     checks,
+    encounter,
     equipment,
     inventory,
     npc,
+    recap,
     rest,
     rumors,
     shop,
@@ -60,6 +62,8 @@ app.include_router(rest.router, prefix="/api")
 app.include_router(skills.router, prefix="/api")
 app.include_router(checks.router, prefix="/api")
 app.include_router(spells.router, prefix="/api")
+app.include_router(encounter.router, prefix="/api")
+app.include_router(recap.router, prefix="/api")
 
 # Mount Mini App static files for local dev (must be last — catch-all)
 miniapp_path = Path(__file__).parent.parent / "miniapp"

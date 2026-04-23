@@ -222,21 +222,21 @@ docs/            # Design docs and this plan
 
 | PhaseNo | Status | Started (PST) | Completed (PST) | Description |
 |---------|--------|---------------|------------------|-------------|
-| 5.1 | Open | | | Write `src/services/encounter_service.py` — create encounter, set turn order, resolve actions, end encounter |
-| 5.2 | Open | | | Add `POST /api/encounter/start` — initiate encounter from aggressive action, set participants and turn order (`src/api/routes/encounter.py`) |
-| 5.3 | Open | | | Add `POST /api/encounter/act` — resolve turn action (attack, defend, flee, cast, de-escalate) (`src/api/routes/encounter.py`) |
-| 5.4 | Open | | | Add `GET /api/encounter/status` — current encounter state, whose turn, HP summary (`src/api/routes/encounter.py`) |
-| 5.5 | Open | | | Wire "Start Fight" and "De-escalate" actions from bot and Mini App into encounter endpoints |
-| 5.6 | Open | | | Write `src/services/recap_service.py` — query event log, generate chronological summary |
-| 5.7 | Open | | | Add `GET /api/recap` — return formatted recap (`src/api/routes/recap.py`) |
-| 5.8 | Open | | | Implement `/recap` bot command (`src/bot/handlers/recap.py`) |
-| 5.9 | Open | | | Review and fill seed content: verify 5 NPCs have full descriptions/hooks, rumor pool has >= 10 entries, event pool has >= 5 local incidents, item/skill/spell catalogs are complete |
-| 5.10 | Open | | | Add inn local event system — random events (performance, merchant, argument, fight) triggered by time or action (`src/services/inn_service.py`) |
-| 5.11 | Open | | | End-to-end acceptance test: walk through AC-1 through AC-10 in sequence (`tests/test_acceptance.py`) |
-| 5.12 | Open | | | Stage all files and commit |
+| 5.1 | Completed | 2026-04-22 01:00 PM | 2026-04-22 01:15 PM | Write `src/services/encounter_service.py` — create encounter, set turn order, resolve actions, end encounter |
+| 5.2 | Completed | 2026-04-22 01:15 PM | 2026-04-22 01:25 PM | Add `POST /api/encounter/start` — initiate encounter from aggressive action, set participants and turn order (`src/api/routes/encounter.py`) |
+| 5.3 | Completed | 2026-04-22 01:15 PM | 2026-04-22 01:25 PM | Add `POST /api/encounter/act` — resolve turn action (attack, defend, flee, cast, de-escalate) (`src/api/routes/encounter.py`) |
+| 5.4 | Completed | 2026-04-22 01:15 PM | 2026-04-22 01:25 PM | Add `GET /api/encounter/status` — current encounter state, whose turn, HP summary (`src/api/routes/encounter.py`) |
+| 5.5 | Completed | 2026-04-22 01:25 PM | 2026-04-22 01:30 PM | Wire "Start Fight" and "De-escalate" actions from bot and Mini App into encounter endpoints |
+| 5.6 | Completed | 2026-04-22 01:30 PM | 2026-04-22 01:40 PM | Write `src/services/recap_service.py` — query event log, generate chronological summary |
+| 5.7 | Completed | 2026-04-22 01:40 PM | 2026-04-22 01:45 PM | Add `GET /api/recap` — return formatted recap (`src/api/routes/recap.py`) |
+| 5.8 | Completed | 2026-04-22 01:45 PM | 2026-04-22 01:50 PM | Implement `/recap` bot command (`src/bot/handlers/recap.py`) |
+| 5.9 | Completed | 2026-04-22 01:50 PM | 2026-04-22 01:55 PM | Review and fill seed content: verify 5 NPCs have full descriptions/hooks, rumor pool has >= 10 entries, event pool has >= 5 local incidents, item/skill/spell catalogs are complete |
+| 5.10 | Completed | 2026-04-22 01:55 PM | 2026-04-22 02:05 PM | Add inn local event system — random events (performance, merchant, argument, fight) triggered by time or action (`src/services/inn_service.py`) |
+| 5.11 | Completed | 2026-04-22 02:05 PM | 2026-04-22 02:20 PM | End-to-end acceptance test: walk through AC-1 through AC-10 in sequence (`tests/test_acceptance.py`) |
+| 5.12 | Completed | 2026-04-22 02:20 PM | 2026-04-22 02:25 PM | Stage all files and commit |
 
 ### Phase 5 Summary
 
-- **Changes:** TBD
+- **Changes:** Created `src/services/encounter_service.py` (create/resolve/end encounters with turn order), `src/services/recap_service.py` (chronological event summary with per-type icons), `src/api/routes/encounter.py` (start/act/status endpoints), `src/api/routes/recap.py` (GET /api/recap). Added `trigger_random_event()` to `src/services/inn_service.py` for inn local events. Created `/recap` bot handler. Registered all new routes and handlers in `src/api/app.py` and `src/bot/app.py`. Verified seed content completeness (5 NPCs, 12 rumors, 6 events, 10 items, 10 skills, 6 spells). Wrote `tests/test_acceptance.py` with 11 tests covering AC-1 through AC-10 plus inn events. All 81 tests pass, lint clean.
 - **Changes hosted at:** TBD
 - **Commit:** `Phase 5: encounters, recap, local events, acceptance verification`

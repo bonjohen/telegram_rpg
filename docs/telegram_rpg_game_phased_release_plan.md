@@ -96,24 +96,24 @@ docs/            # Design docs and this plan
 
 | PhaseNo | Status | Started (PST) | Completed (PST) | Description |
 |---------|--------|---------------|------------------|-------------|
-| 1.1 | Open | | | Implement `/start` private handler — welcome message and character creation entry point (`src/bot/handlers/start.py`) |
-| 1.2 | Open | | | Implement character creation ConversationHandler — name, archetype, description (`src/bot/handlers/create_character.py`) |
-| 1.3 | Open | | | Write `src/services/character_service.py` — create_player(), create_character() with default stats/HP/mana/gold/starter items |
-| 1.4 | Open | | | Implement `/join` group handler — link telegram user to character, announce arrival, log event (`src/bot/handlers/join.py`) |
-| 1.5 | Open | | | Implement `/look` handler — query inn state, NPCs present, mood, active event, offer action buttons (`src/bot/handlers/look.py`) |
-| 1.6 | Open | | | Implement `/status` handler — character HP, mana, gold, conditions summary (`src/bot/handlers/status.py`) |
-| 1.7 | Open | | | Implement `/sheet` handler — sends Mini App launch button (placeholder URL for now) (`src/bot/handlers/sheet.py`) |
-| 1.8 | Open | | | Implement `/help` handler — command reference (`src/bot/handlers/help.py`) |
-| 1.9 | Open | | | Write `src/services/inn_service.py` — get_inn_state(), get_npcs_present() |
-| 1.10 | Open | | | Write `src/services/event_service.py` — log_event(event_type, actor_id, detail, public) |
-| 1.11 | Open | | | Register all handlers in bot app entry point (`src/bot/app.py`) |
-| 1.12 | Open | | | Ensure freeform group messages never trigger state-mutation services (AC-10) |
-| 1.13 | Open | | | Write tests: onboarding flow, duplicate join prevention, /look output, /status output (`tests/test_onboarding.py`, `tests/test_commands.py`) |
-| 1.14 | Open | | | Stage all files and commit |
+| 1.1 | Completed | 2026-04-22 12:15 PM | 2026-04-22 12:16 PM | Implement `/start` private handler — welcome message and character creation entry point (`src/bot/handlers/start.py`) |
+| 1.2 | Completed | 2026-04-22 12:16 PM | 2026-04-22 12:18 PM | Implement character creation ConversationHandler — name, archetype, description (`src/bot/handlers/create_character.py`) |
+| 1.3 | Completed | 2026-04-22 12:13 PM | 2026-04-22 12:15 PM | Write `src/services/character_service.py` — create_player(), create_character() with default stats/HP/mana/gold/starter items |
+| 1.4 | Completed | 2026-04-22 12:18 PM | 2026-04-22 12:19 PM | Implement `/join` group handler — link telegram user to character, announce arrival, log event (`src/bot/handlers/join.py`) |
+| 1.5 | Completed | 2026-04-22 12:19 PM | 2026-04-22 12:20 PM | Implement `/look` handler — query inn state, NPCs present, mood, active event, offer action buttons (`src/bot/handlers/look.py`) |
+| 1.6 | Completed | 2026-04-22 12:20 PM | 2026-04-22 12:21 PM | Implement `/status` handler — character HP, mana, gold, conditions summary (`src/bot/handlers/status.py`) |
+| 1.7 | Completed | 2026-04-22 12:21 PM | 2026-04-22 12:22 PM | Implement `/sheet` handler — sends Mini App launch button (`src/bot/handlers/sheet.py`) |
+| 1.8 | Completed | 2026-04-22 12:22 PM | 2026-04-22 12:23 PM | Implement `/help` handler — command reference (`src/bot/handlers/help.py`) |
+| 1.9 | Completed | 2026-04-22 12:13 PM | 2026-04-22 12:14 PM | Write `src/services/inn_service.py` — get_inn_state(), get_npcs_present() |
+| 1.10 | Completed | 2026-04-22 12:13 PM | 2026-04-22 12:14 PM | Write `src/services/event_service.py` — log_event(event_type, actor_id, detail, public) |
+| 1.11 | Completed | 2026-04-22 12:23 PM | 2026-04-22 12:24 PM | Register all handlers in bot app entry point (`src/bot/app.py`) |
+| 1.12 | Completed | 2026-04-22 12:24 PM | 2026-04-22 12:25 PM | Ensure freeform group messages never trigger state-mutation services (AC-10) |
+| 1.13 | Completed | 2026-04-22 12:25 PM | 2026-04-22 12:28 PM | Write tests: onboarding flow, duplicate join prevention, /look output, /status output (`tests/test_onboarding.py`, `tests/test_commands.py`) |
+| 1.14 | Completed | 2026-04-22 12:28 PM | 2026-04-22 12:28 PM | Stage all files and commit |
 
 ### Phase 1 Summary
 
-- **Changes:** TBD
+- **Changes:** Implemented 7 bot handlers (/start, /create, /join, /look, /status, /sheet, /help) with ConversationHandler for character creation. Built character_service (player creation, character creation with archetype bonuses, stats, starter items, skills, spells), inn_service (state + NPC queries + formatted output), and event_service (public/private event logging). Registered all handlers in bot app. 19 new tests (38 total) covering onboarding flow, character creation with all archetypes, stat bonuses, starter items, duplicate prevention, inn state, events, and AC-10 freeform safety.
 - **Changes hosted at:** TBD
 - **Commit:** `Phase 1: bot onboarding, character creation, /join, /look, /status, /help`
 

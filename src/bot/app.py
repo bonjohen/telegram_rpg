@@ -19,8 +19,19 @@ def create_bot_app():
 
     application = ApplicationBuilder().token(settings.bot_token).build()
 
-    # Handlers will be registered here in Phase 1
-    logger.info("Bot application created, ready to start polling")
+    # Register handlers
+    from src.bot.handlers import create_character, help, join, look, sheet, start, status
+
+    # ConversationHandler must come before simple command handlers
+    application.add_handler(create_character.handler)
+    application.add_handler(start.handler)
+    application.add_handler(join.handler)
+    application.add_handler(look.handler)
+    application.add_handler(status.handler)
+    application.add_handler(sheet.handler)
+    application.add_handler(help.handler)
+
+    logger.info("Bot application created with all handlers registered")
     return application
 
 
